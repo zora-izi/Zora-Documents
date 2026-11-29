@@ -1,6 +1,6 @@
 # Terms of Service
 
-**Last updated:** 20 June 2026
+**Last updated:** 29 November 2026
 
 Welcome to **Zora**. These Terms of Service (“Terms”) are a binding agreement between you (“you,” “your,” or “User”) and **Blank Page Digital Ltd** (“Company,” “we,” “us,” or “our”) for your use of the Zora mobile application on iOS and Android, and related web pages we provide for support, legal policies, and account deletion.
 
@@ -117,7 +117,7 @@ On a new device or reinstall, use **Restore purchases** in the App (Settings or 
 Zora may use third-party AI services (including **Google Gemini**) to:
 
 - estimate nutrition from food photos;
-- help parse meal descriptions you type; and
+- help parse meal descriptions you type or say (including with Siri on iPhone); and
 - generate short readiness, sleep, strain, stress, and recovery explanations from your metrics and history.
 
 In production, requests are sent through our servers so API keys stay secure. Model names and providers may change over time.
@@ -167,7 +167,7 @@ With your permission, Zora may read data from **Apple Health** (iOS) and **Healt
 
 ### 7.2 Other third parties
 
-The App also relies on services such as **RevenueCat** (subscriptions), **Edamam** and **USDA FoodData Central** (nutrition lookup), **Open Food Facts** (barcode/product lookup), **Google** (AI), **Railway** (hosting), and app store platforms. Features depending on them may be limited if those services are unavailable.
+The App also relies on services such as **RevenueCat** (subscriptions), **Edamam** and **USDA FoodData Central** (nutrition lookup), **Open Food Facts** (barcode/product lookup), **Google** (AI), **Apple** and **Google** speech recognition and **Siri** (voice logging), **Railway** (hosting), and app store platforms. Features depending on them may be limited if those services are unavailable.
 
 ---
 
