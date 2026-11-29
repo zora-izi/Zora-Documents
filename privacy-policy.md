@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last updated:** 24 November 2026
+**Last updated:** 29 November 2026
 
 **Blank Page Digital Ltd** (“we,” “us,” or “our”) operates the **Zora** mobile application (the “App”) on iOS and Android. This Privacy Policy explains how we collect, use, store, share, and protect personal data when you use Zora.
 
@@ -81,6 +81,8 @@ If you tap the microphone to describe a meal, Zora asks for **microphone** and *
 
 **We do not record, store, or receive your audio.** Zora only receives the resulting text, which is then handled like any meal you type (see 1.3 and 1.5).
 
+On iPhone you can also log a meal with **Siri** (for example, "Hey Siri, Zora food"). Siri is Apple's service: Apple turns your speech into text under Apple's privacy policy and your Siri settings, and passes only that text to Zora. Zora handles it like any meal you type. We do not receive your audio or your Siri history.
+
 ### 1.8 Food-logging problem reports
 
 To find and fix foods Zora gets wrong, the App sends us a short report when food logging goes wrong: no food was found, the automated estimate failed, you edited or deleted an estimated item, or you tapped **"This looks wrong"**.
@@ -127,7 +129,7 @@ We share data only as needed to run the App:
 
 | Recipient | Purpose |
 |-----------|---------|
-| **Apple** | Sign in with Apple, App Store purchases, HealthKit (if you enable it), speech recognition for voice logging (iOS) |
+| **Apple** | Sign in with Apple, App Store purchases, HealthKit (if you enable it), speech recognition for voice logging and Siri (iOS) |
 | **Google** | Sign in with Google, Play purchases, Health Connect (if you enable it), Gemini AI processing, speech recognition for voice logging (Android) |
 | **RevenueCat** | Subscription and entitlement status |
 | **Edamam** | Nutrition database lookup (via our backend) |
