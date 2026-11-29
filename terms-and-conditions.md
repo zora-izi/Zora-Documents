@@ -157,6 +157,10 @@ You agree not to:
 - use the App to build a competing product; or
 - impersonate others or misuse the service in violation of law.
 
+### 6.4 Problem reports and feedback
+
+When food logging goes wrong, or you tap **"This looks wrong"**, the App sends us a short problem report so we can fix food estimates. By default a report contains only technical details. If you turn on **Settings → Help improve food recognition**, it also includes what you typed or said, what Zora estimated, and any corrections you made. Reports are not linked to your account. You can turn the setting off at any time. You agree that we may use reports and any feedback you send us to fix and improve the App, without any obligation to you. Section 1.8 of the [Privacy Policy](https://zora-izi.github.io/Zora-Documents/privacy-policy) explains exactly what reports contain and how long we keep them.
+
 ---
 
 ## 7. Third-party services and health integrations
