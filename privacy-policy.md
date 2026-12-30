@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last updated:** 29 November 2026
+**Last updated:** 30 December 2026
 
 **Blank Page Digital Ltd** (“we,” “us,” or “our”) operates the **Zora** mobile application (the “App”) on iOS and Android. This Privacy Policy explains how we collect, use, store, share, and protect personal data when you use Zora.
 
@@ -36,6 +36,7 @@ During setup you may provide:
 
 - date of birth (used on your device for calculations; we may store age on our servers);
 - gender, height, weight, activity level, and display name;
+- the goals you choose (for example lose weight, better sleep or more energy), an optional goal in your own words, and an optional target weight;
 - an optional profile photo (stored on our servers if you choose one, so it can sync across reinstalls).
 
 ### 1.3 Wellness data you log in the App
@@ -52,7 +53,7 @@ Depending on how you use Zora, we may process:
 
 If you grant permission, Zora reads data from **Apple Health** (iOS) or **Health Connect** (Android), such as sleep, heart rate, heart rate variability, activity, workouts, VO₂ max, respiratory rate, and wrist temperature (where available).
 
-On iOS, when Apple Health reports menstrual flow data and you have granted permission, Zora may use it as optional context for readiness metrics (for example HRV and resting heart rate). We do not provide full cycle-sync coaching.
+On iOS, if you grant permission, Zora reads whether Apple Health has menstrual flow logged for a day. This is used only on your device. From version 1.1.2, on a day with logged flow, a lower HRV or a higher resting heart rate counts for less in your recovery score (a small, limited adjustment shown as its own "Cycle context" line), and the recovery and stress explanations say that these changes are common during a period. This information is not stored on our servers and is not sent to our AI providers. Zora does not track or predict cycles.
 
 **We do not upload your full Apple Health or Health Connect history to our database.** With your permission, we may write certain summaries back to those platforms (for example, daily nutrition totals).
 
@@ -63,7 +64,7 @@ Apple and Google control their own health services under their privacy policies 
 Zora uses third-party AI services (including **Google Gemini**) to:
 
 - estimate nutrition from photos and text you submit; and
-- generate short readiness, sleep, strain, stress, and recovery explanations (“coach” text) from summaries of your metrics (for example sleep duration, heart rate trends, or workout strain).
+- generate short readiness, sleep, strain, stress, and recovery explanations (“coach” text) from summaries of your metrics (for example sleep duration, heart rate trends, or workout strain), your goals, and, for sleep explanations, what you logged eating or drinking that evening (for example the time of your last meal, caffeine or alcohol).
 
 In production, these requests are usually sent through our servers so API keys stay secure. Do not put medical secrets in free-text fields you send for AI processing.
 
